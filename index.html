@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>F급 게이트 요리사 그림 앨범</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--br:#6b4a35;--ln:#eadfcf;--ln2:#d8c6b0;--cr:#fffdf8;--cr2:#faf5e9;--or:#e8735a;--mint:#bfe8d4;--mint2:#7cc7a8;--yl:#ffe9a8;--pk:#ff8fc7;--mu:#9a7f6a;--tx:#4e3626}
+*{box-sizing:border-box}
+html,body{margin:0;color:var(--tx);font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+body{background-color:#fff4e8;background-image:conic-gradient(#ffe3cc 25%,#fff4e8 0 50%,#ffe3cc 0 75%,#fff4e8 0);background-size:44px 44px;animation:bg 30s linear infinite}
+@keyframes bg{to{background-position:440px 440px}}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 14px}
+header{position:sticky;top:0;z-index:5;padding:12px 0 8px}
+.hd{position:relative;background:var(--cr);border:2.6px solid var(--br);border-radius:24px;padding:22px 16px 12px;box-shadow:0 5px 0 rgba(107,74,53,.18)}
+.tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--mint);border:2.4px solid var(--br);border-radius:99px;padding:3px 14px;font-weight:800;font-size:13px;white-space:nowrap;box-shadow:0 3px 0 rgba(107,74,53,.15)}
+.tag .bob{display:inline-block;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-3px) rotate(-6deg)}}
+.top{display:flex;align-items:center;gap:12px;padding:0 0 10px}
+.pan{position:relative;font-size:30px;flex:none;line-height:1;animation:wig 3s ease-in-out infinite}
+@keyframes wig{0%,100%{transform:rotate(0)}10%{transform:rotate(-10deg)}20%{transform:rotate(8deg)}30%{transform:rotate(0)}}
+.pan::before,.pan::after{content:"";position:absolute;left:12px;top:-6px;width:5px;height:12px;border-radius:99px;background:#fff;border:1.5px solid var(--ln2);opacity:0;animation:steam 2.4s ease-in-out infinite}
+.pan::after{left:20px;animation-delay:1.2s}
+@keyframes steam{0%{opacity:0;transform:translateY(4px) scale(.7)}40%{opacity:.9}100%{opacity:0;transform:translateY(-12px) scale(1.1)}}
+h1{margin:0;font-weight:900;font-size:21px;letter-spacing:-.3px;color:var(--tx)}
+h1 small{display:block;font-weight:800;font-size:10.5px;letter-spacing:3px;color:var(--or);margin-bottom:2px}
+.count{margin-left:auto;font-size:12px;font-weight:700;color:var(--br);background:var(--yl);border:2px solid var(--br);border-radius:99px;padding:3px 10px;white-space:nowrap}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.chips{display:flex;gap:6px;overflow-x:auto;flex:1 1 100%;padding:2px 2px 6px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:2px solid var(--br);background:var(--cr);color:var(--br);border-radius:99px;padding:5px 12px;font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap;transition:transform .15s}
+.chip:hover{transform:translateY(-2px)}
+.chip b{color:var(--or);font-weight:800;margin-left:4px}
+.chip.on{background:var(--br);color:#fff}
+.chip.on b{color:var(--yl)}
+.search{flex:1;min-width:0;border:2px solid var(--ln2);background:var(--cr2);color:var(--tx);border-radius:12px;padding:8px 12px;font:inherit;font-size:13.5px;outline:none}
+.search:focus{border-color:var(--br);background:#fff}
+.tg{flex:none;font-size:12px;font-weight:600;color:var(--mu);display:flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
+.tg input{accent-color:var(--br)}
+main{padding:10px 0 50px}
+section{margin-bottom:20px;background:var(--cr);border:2.6px solid var(--br);border-radius:24px;padding:16px 14px 16px;box-shadow:0 5px 0 rgba(107,74,53,.18)}
+section h2{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-weight:900;font-size:17px}
+section h2 span{font-weight:800;font-size:11.5px;color:var(--br);background:var(--mint);border:1.8px solid var(--br);border-radius:99px;padding:1px 9px}
+section p.ds{margin:0 0 12px;font-size:12.5px;color:var(--mu);border-bottom:2px dashed var(--ln);padding-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.grid.tall{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+.card{position:relative;background:#fff;border:2.2px solid var(--br);border-radius:16px;overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s;animation:in .45s cubic-bezier(.3,1.4,.6,1) both;box-shadow:0 3px 0 rgba(107,74,53,.15)}
+.card:nth-child(odd):hover{transform:translateY(-3px) rotate(-1.2deg)}
+.card:nth-child(even):hover{transform:translateY(-3px) rotate(1.2deg)}
+.card:hover{box-shadow:0 7px 0 rgba(107,74,53,.18)}
+@keyframes in{from{opacity:0;transform:translateY(10px) scale(.96)}}
+.thumb{aspect-ratio:4/3;background:var(--cr2) center/cover no-repeat;border-bottom:2px solid var(--ln)}
+.tall .thumb{aspect-ratio:3/4}
+.contain .thumb{background-size:contain;background-color:var(--cr2)}
+.meta{padding:7px 9px 9px}
+.nm{font-size:12px;font-weight:600;word-break:break-all;line-height:1.35}
+.fm{display:flex;gap:4px;margin-top:5px;flex-wrap:wrap}
+.fm i{font-style:normal;font-size:10px;font-weight:700;color:var(--br);background:var(--cr2);border:1.5px solid var(--ln2);border-radius:6px;padding:0 5px}
+.empty,.err{text-align:center;color:var(--mu);padding:40px 0;font-size:14px;font-weight:600}
+.err b{color:var(--or)}
+/* viewer */
+.vw{position:fixed;inset:0;z-index:20;background:rgba(78,54,38,.72);backdrop-filter:blur(4px);display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.vw.on{display:flex;animation:pop .3s cubic-bezier(.3,1.4,.6,1)}
+@keyframes pop{from{opacity:0;transform:scale(.94)}}
+.vw img{max-width:100%;max-height:64vh;border-radius:18px;border:3px solid var(--br);box-shadow:0 8px 0 rgba(0,0,0,.18);background:var(--cr)}
+.vw .info{margin-top:14px;text-align:center;width:100%;max-width:560px;background:var(--cr);border:2.6px solid var(--br);border-radius:20px;padding:12px 12px 14px}
+.vw .fn{font-size:15px;font-weight:800;word-break:break-all}
+.vw .sub{font-size:12px;color:var(--mu);margin:4px 0 12px}
+.vw .btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.vw button,.vw a.b{border:2px solid var(--br);background:#fff;color:var(--br);border-radius:99px;padding:7px 13px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;text-decoration:none;transition:transform .15s}
+.vw .btns button:hover,.vw a.b:hover{transform:translateY(-2px);background:var(--yl)}
+.vw .x{position:absolute;top:12px;right:14px;width:40px;height:40px;font-size:18px;background:var(--cr);border:2.4px solid var(--br);border-radius:50%;color:var(--br);cursor:pointer}
+.vw .nav{position:absolute;top:42%;width:42px;height:42px;font-size:24px;line-height:1;background:var(--cr);border:2.4px solid var(--br);border-radius:50%;color:var(--br);cursor:pointer}
+.vw .pv{left:8px}.vw .nx{right:8px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--mint);border:2.4px solid var(--br);color:var(--br);font-weight:800;padding:8px 16px;border-radius:99px;font-size:13px;z-index:30;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.on{opacity:1}
+footer{text-align:center;color:var(--br);font-size:12px;font-weight:600;padding:0 0 30px}
+@media(max-width:560px){header{position:static}.hd{padding:20px 12px 10px}h1{font-size:17px}h1 small{font-size:9.5px;letter-spacing:1.5px}.pan{font-size:24px}.count{font-size:11px;padding:2px 8px}.grid{gap:9px}}
+footer span{background:var(--cr);border:2px solid var(--br);border-radius:99px;padding:5px 14px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="hd">
+  <div class="tag"><span class="bob">🫧</span> 푸딩이 그림 찾아줄게요</div>
+  <div class="top"><span class="pan">🍳</span><h1><small>SURVIVAL COOKING HUNTER</small>F급 게이트 요리사 그림 앨범</h1><span class="count" id="count">불러오는 중…</span></div>
+  <div class="bar">
+    <div class="chips" id="chips"></div>
+    <input class="search" id="q" placeholder="파일 이름으로 찾기 (예: cook, hol, friend)">
+    <label class="tg"><input type="checkbox" id="dup"> png·jpg 원본도 따로</label>
+  </div>
+</div></div></header>
+<main><div class="wrap" id="list"><p class="empty">그림 목록을 불러오고 있어요…</p></div></main>
+<footer><span>🐣 저장소에 그림을 올리면 여기에 자동으로 나타나요</span></footer>
+
+<div class="vw" id="vw">
+  <button class="x" id="vx" aria-label="닫기">✕</button>
+  <button class="nav pv" id="vp" aria-label="이전">‹</button>
+  <button class="nav nx" id="vn" aria-label="다음">›</button>
+  <img id="vi" alt="">
+  <div class="info">
+    <div class="fn" id="vf"></div>
+    <div class="sub" id="vs"></div>
+    <div class="btns">
+      <button data-copy="name">이름 복사</button>
+      <button data-copy="url">주소 복사</button>
+      <button data-copy="img">{{img::주소}} 복사</button>
+      <a class="b" id="vo" target="_blank" rel="noopener">원본 열기</a>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===== 설정: 저장소가 바뀌면 여기만 고치면 돼요 ===== */
+const OWNER = "noonyeojeong-hash";
+const REPO = "gate-assets";
+const BRANCH = "main";
+/* ================================================= */
+const RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/`;
+const IMG = /\.(webp|png|jpe?g|gif|avif|svg)$/i;
+
+// 묶음 규칙: 위에서부터 먼저 맞는 묶음에 들어가요
+const GROUPS = [
+  { id:"cook",   name:"요리",          ds:"요리 성공·실패·먹기·부산물 (scene-cook/eat/byproduct)", test:n=>/^scene-(cook|eat|byproduct|oops)/.test(n) },
+  { id:"estate", name:"안전가옥·영지",  ds:"영지·가구 설치·수확·온천·휴식·잠 (scene-estate/install/harvest/spa/rest/sleep)", test:n=>/^scene-(estate|install|harvest|spa|rest|sleep|family|birthday)/.test(n) },
+  { id:"friend", name:"영지 친구들",    ds:"푸딩·버터·소다·붕어빵 (scene-friend-*)",           test:n=>/^scene-friend/.test(n) },
+  { id:"trade",  name:"장사·경매",      ds:"출품·판매·미판매·식당·승급·장비 (scene-listing/sold/restaurant…)", test:n=>/^scene-(listing|sold|unsold|restaurant|promote|gear)/.test(n) },
+  { id:"gate",   name:"게이트·위기",    ds:"게이트·탐색·채집·조우·공격·방어·도주 (scene-gate/explore/flee…)", test:n=>/^scene-(gate|explore|gather|find|treasure|encounter|attack|defend|flee|hurt|victory|otherworld)/.test(n) },
+  { id:"season", name:"계절·풍경",      ds:"봄·여름·가을·겨울·풍경 (scene-season/scenery)",    test:n=>/^scene-(season|scenery)/.test(n) },
+  { id:"hol",    name:"기념일·축제",    ds:"설날~크리스마스, 게이트의 날 (scene-hol-*)",       test:n=>/^scene-hol-/.test(n) },
+  { id:"icon",   name:"아이콘",         ds:"음식·재료·작물·씨앗·동물 아이콘 (gate-icon-*)",    test:n=>/^gate-icon-|^icon/.test(n), contain:true },
+  { id:"stk",    name:"스티커",         ds:"요리·일상·감정·골렘·함께 (gate-stk-*, gate-stickers)", test:n=>/^gate-(stk|stickers)/.test(n), contain:true },
+  { id:"ui",     name:"화면 꾸미기",    ds:"UI 시트·헤더·알림 아이콘·배경화면",                 test:n=>/^gate-|^wallpaper/.test(n), contain:true },
+  { id:"etc",    name:"기타",           ds:"아직 묶음이 없는 그림",                             test:()=>true }
+];
+
+const $ = s => document.querySelector(s);
+let ALL = [], VIEW = [], cur = 0, group = "all";
+
+const base = p => p.replace(/\.[^.]+$/, "");
+const ext  = p => (p.match(/\.([^.]+)$/) || [,""])[1].toLowerCase();
+const kb   = b => b >= 1048576 ? (b/1048576).toFixed(1)+"MB" : Math.max(1,Math.round(b/1024))+"KB";
+const rank = e => ({webp:0,jpg:1,jpeg:1,png:2,gif:3,avif:4,svg:5}[e] ?? 9);
+
+function toast(t){ const el=$("#toast"); el.textContent=t; el.classList.add("on"); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove("on"),1400); }
+async function copy(t){ try{ await navigator.clipboard.writeText(t); toast("복사했어요"); }catch(e){ prompt("복사해서 쓰세요", t); } }
+
+async function load(){
+  try{
+    const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`);
+    if(!r.ok) throw new Error(r.status === 403 ? "깃허브 조회 한도(1시간 60번)를 넘었어요. 잠시 후 새로고침해 주세요." : "목록을 못 불러왔어요 ("+r.status+")");
+    const j = await r.json();
+    const files = j.tree.filter(x => x.type==="blob" && IMG.test(x.path));
+    // 같은 이름의 webp/png/jpg 를 한 장으로 묶기
+    const map = new Map();
+    for(const f of files){
+      const k = base(f.path);
+      if(!map.has(k)) map.set(k, []);
+      map.get(k).push(f);
+    }
+    ALL = [...map.entries()].map(([k, fs]) => {
+      fs.sort((a,b) => rank(ext(a.path)) - rank(ext(b.path)));
+      const name = fs[0].path.split("/").pop();
+      const folder = fs[0].path.includes("/") ? fs[0].path.split("/").slice(0,-1).join("/") : "";
+      const g = folder ? { id:"f:"+folder, name:"📁 "+folder, ds:"폴더", test:()=>true } : GROUPS.find(g => g.test(name));
+      return { key:k, files:fs, main:fs[0], name, group:g };
+    }).sort((a,b) => a.key.localeCompare(b.key, "ko", {numeric:true}));
+    render();
+  }catch(e){
+    $("#list").innerHTML = `<p class="err"><b>앗.</b> ${e.message}</p>`;
+    $("#count").textContent = "";
+  }
+}
+
+function items(){
+  const q = $("#q").value.trim().toLowerCase();
+  const dup = $("#dup").checked;
+  let list = [];
+  for(const it of ALL){
+    const fs = dup ? it.files : [it.main];
+    for(const f of fs) list.push({ ...it, main:f, name:f.path.split("/").pop() });
+  }
+  if(q) list = list.filter(it => it.main.path.toLowerCase().includes(q));
+  return list;
+}
+
+function render(){
+  const list = items();
+  const groups = [];
+  for(const it of list){
+    let g = groups.find(x => x.g.id === it.group.id);
+    if(!g){ g = { g:it.group, items:[] }; groups.push(g); }
+    g.items.push(it);
+  }
+  const order = id => { const i = GROUPS.findIndex(g => g.id===id); return i<0 ? 50 : i; };
+  groups.sort((a,b) => order(a.g.id) - order(b.g.id));
+
+  $("#chips").innerHTML = `<span class="chip ${group==="all"?"on":""}" data-g="all">전체<b>${list.length}</b></span>` +
+    groups.map(x => `<span class="chip ${group===x.g.id?"on":""}" data-g="${x.g.id}">${x.g.name}<b>${x.items.length}</b></span>`).join("");
+  $("#count").textContent = `그림 ${ALL.length}장`;
+
+  const shown = group==="all" ? groups : groups.filter(x => x.g.id===group);
+  VIEW = shown.flatMap(x => x.items);
+  if(!VIEW.length){ $("#list").innerHTML = `<p class="empty">찾는 그림이 없어요.</p>`; return; }
+  let n = 0;
+  $("#list").innerHTML = shown.map(x => `
+    <section>
+      <h2>${x.g.name}<span>${x.items.length}장</span></h2>
+      <p class="ds">${x.g.ds}</p>
+      <div class="grid ${x.g.tall?"tall":""} ${x.g.contain?"contain":""}">
+        ${x.items.map(it => {
+          const i = n++;
+          const fm = (it.files.length>1 && !$("#dup").checked) ? it.files.map(f=>`<i>${ext(f.path)}</i>`).join("") : `<i>${ext(it.main.path)}</i>`;
+          return `<div class="card" data-i="${i}" style="animation-delay:${Math.min(i,30)*18}ms">
+            <div class="thumb" style="background-image:url('${RAW}${encodeURI(it.main.path)}')"></div>
+            <div class="meta"><div class="nm">${it.name}</div><div class="fm">${fm}<i>${kb(it.main.size)}</i></div></div>
+          </div>`;
+        }).join("")}
+      </div>
+    </section>`).join("");
+}
+
+function open(i){
+  cur = (i + VIEW.length) % VIEW.length;
+  const it = VIEW[cur], url = RAW + encodeURI(it.main.path);
+  $("#vi").src = url; $("#vi").alt = it.name;
+  $("#vf").textContent = it.name;
+  $("#vs").textContent = `${it.group.name} · ${kb(it.main.size)}` + (it.files.length>1 ? ` · ${it.files.map(f=>ext(f.path)).join("/")} 있음` : "");
+  $("#vo").href = url;
+  $("#vw").classList.add("on");
+}
+const close = () => $("#vw").classList.remove("on");
+
+document.addEventListener("click", e => {
+  const chip = e.target.closest(".chip"); if(chip){ group = chip.dataset.g; render(); window.scrollTo({top:0,behavior:"smooth"}); return; }
+  const card = e.target.closest(".card"); if(card){ open(+card.dataset.i); return; }
+  const b = e.target.closest("[data-copy]");
+  if(b){ const it = VIEW[cur], url = RAW + encodeURI(it.main.path);
+    copy(b.dataset.copy==="name" ? it.name : b.dataset.copy==="url" ? url : `{{img::${url}}}`); return; }
+  if(e.target.id==="vw") close();
+});
+$("#vx").onclick = close;
+$("#vp").onclick = () => open(cur-1);
+$("#vn").onclick = () => open(cur+1);
+document.addEventListener("keydown", e => {
+  if(!$("#vw").classList.contains("on")) return;
+  if(e.key==="Escape") close(); if(e.key==="ArrowLeft") open(cur-1); if(e.key==="ArrowRight") open(cur+1);
+});
+let sx = 0;
+$("#vw").addEventListener("touchstart", e => sx = e.touches[0].clientX, {passive:true});
+$("#vw").addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - sx; if(Math.abs(d) > 50) open(cur + (d < 0 ? 1 : -1)); });
+$("#q").addEventListener("input", render);
+$("#dup").addEventListener("change", render);
+load();
+</script>
+</body>
+</html>
